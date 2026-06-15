@@ -7,7 +7,7 @@ import java.util.concurrent.Executors;
 
 public class MultiThreadServer {
 
-    private static final int PORT = 5300;
+    private static final int PORT = 5000;
     private static final int POOL_SIZE = 5;
 
     public static void main(String[] args) {
